@@ -4,11 +4,13 @@ AI infrastructure for the trades. On-site. On your terms.
 
 ---
 
-Contractors don't need another SaaS dashboard. They need someone on their team who knows the business, never clocks out, and gets things done.
+Contractors don't need another SaaS subscription. They need someone on their team who knows the business inside and out, never clocks out, and gets things done without being asked twice.
 
-Contractor Machine deploys a Mac Mini M4 Pro directly to your job site. On your network. Under your control. No cloud middleman. No data leaving your building.
+That's what Contractor Machine is.
 
-Running on it: **The Board of Advisors** — four AI agents built specifically for contractors, each owning a slice of your business.
+Your system runs on hardware installed directly at your business. Your data stays on your network. No cloud middleman. No monthly fee creep. No vendor holding your business hostage.
+
+What you get is **Mission Control** — a dashboard that gives you a real-time view of your entire operation — and **The Board of Advisors**, four AI agents that each own a piece of your business and work it every single day.
 
 ---
 
@@ -30,9 +32,11 @@ Gets your name out and keeps it out there. Manages reviews, referrals, local SEO
 
 ## How it works
 
-Your edge server runs Claude Code. Your agents run on it. They connect to your CRM, your calendar, your phone system. They work while you work, and they keep working when you go home.
+When a lead comes in, The Closer responds immediately and works the pipeline until it books. When a job kicks off, The Foreman takes over — scheduling, crew prep, client updates, close-out. The Auditor tracks every dollar on every job in real time. The Amplifier turns completed work into reviews, referrals, and repeat business.
 
-No subscription tiers. No feature gates. No vendor lock-in. You own the hardware. You own the data.
+You watch it happen in Mission Control. You step in when you want to. The rest runs on its own.
+
+The hardware sits on your network. Your data never leaves your building. You own it.
 
 ---
 
@@ -40,7 +44,7 @@ No subscription tiers. No feature gates. No vendor lock-in. You own the hardware
 
 Starting with roofing. Expanding to plumbing and HVAC.
 
-If you run a contracting business and want to be one of the first to run a Board of Advisors, reach out.
+If you run a contracting business and want to be among the first to install a Board of Advisors, reach out.
 
 ---
 
